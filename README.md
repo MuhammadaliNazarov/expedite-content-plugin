@@ -16,7 +16,7 @@ Claude Code plugin with Expedite's content tools. Drafts only: nothing in here p
 ## Install
 
 ```
-/plugin marketplace add <github-owner>/expedite-content-plugin
+/plugin marketplace add AliNazaarov/expedite-content-plugin
 /plugin install expedite-content@expedite
 ```
 
