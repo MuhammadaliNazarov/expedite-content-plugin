@@ -1,0 +1,7 @@
+{
+  "name": "expedite-content",
+  "version": "0.1.0",
+  "description": "Expedite's content tools: the ghostwriter (LinkedIn, X, weekly newsletter in the company voice), the house voice and claims check, a separate roast agent, and the copywriting skills they use.",
+  "author": { "name": "Expedite" },
+  "keywords": ["expedite", "linkedin", "newsletter", "ghostwriting", "legal-marketing"]
+}
