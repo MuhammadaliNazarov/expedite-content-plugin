@@ -1,11 +1,16 @@
 {
   "name": "expedite",
-  "owner": { "name": "Expedite" },
+  "owner": {
+    "name": "Expedite"
+  },
   "plugins": [
     {
       "name": "expedite-content",
       "source": "./",
       "description": "Ghostwriter for Expedite's LinkedIn, X and newsletter, with the house voice, claims check and roast agent."
     }
-  ]
+  ],
+  "metadata": {
+    "description": "Expedite's internal Claude Code plugins."
+  }
 }
